@@ -56,8 +56,8 @@ with col1:
         st.table(dff)
 
         melted = df.melt(id_vars='name', value_vars=['kor','math','eng','info'], var_name='subject', value_name='score')
-        fig=px.bar(melted, x='name', y='score', color='subject', barmode='group', title='학생별 과목 점수')
-        st.plotly_chart(fig)
+        #fig=px.bar(melted, x='name', y='score', color='subject', barmode='group', title='학생별 과목 점수')
+        #st.plotly_chart(fig)
         
         
         #st.plotly_chart(df)
