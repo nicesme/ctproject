@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 #import plotly.figure_factory as ff  #시각화도구 plotly
-import plotly.express as px      #상호작용이 되는 그래프 생성
+#import plotly.express as px      #상호작용이 되는 그래프 생성
 #import matplotlib.pyplot as plt  이것은 상호작용이 안 됨. 정적인 그래프
 
 #global variable
